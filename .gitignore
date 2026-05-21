@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+*.xlsx
+*.xls
+
+venv/
+.env
+
+godisnji_maksimumi.py
+priprema_podataka.py
